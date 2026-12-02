@@ -20,16 +20,9 @@
 
 Bienvenido a mi repositorio de GitHub para los años de estudio en el grado de DAM
 
-No, este no sera mi repositorio principal para proyectos futuros
+Soy Alberto Romero Meléndez, estudiante de Programación que aspira a ser desarrollador de Videojuegos. 
 
-Si, intentare mantenerlo limpio a pesar de que es un repositorio usado unicamente para prácticas
-
-Si, la imagen es copyright free, la dibuje en base a un meme que me parecio gracioso
-
-Si, yo tambien creo que me estoy pasando de largo con esta cosa del "si" y "no", pero que se le va a hacer
-
-Lección del día, no me dejes solo con tu ordenador si usas linux, ejecutare el código del inicio del README.
-Sin mas dilación, investiga los repositorios como te plazca (no me pongan mala nota pls ;-;)
+Los repositorios principales que pueden resultar interesantes para el profesorado son los siguientes
 
 | Repositorio | Descripción | Tecnología |
 |-------------|-------------|------------|
