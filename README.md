@@ -22,6 +22,8 @@ Bienvenido a mi repositorio de GitHub para los años de estudio en el grado de D
 
 Soy Alberto Romero Meléndez, estudiante de Programación que aspira a ser desarrollador de Videojuegos. 
 
+Actualmente cuento con conocimientos básicos en varios ámbitos (C++, Java, HTML5, CSS, Unreal Engine 5, entre otros).
+
 Los repositorios principales que pueden resultar interesantes para el profesorado son los siguientes
 
 | Repositorio | Descripción | Tecnología |
