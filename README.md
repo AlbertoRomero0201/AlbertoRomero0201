@@ -16,7 +16,7 @@
 
 </div>
 
-##  01 · Hoooola buenas!
+##  · Hoooola buenas!
 
 Bienvenido a mi repositorio de GitHub para los años de estudio en el grado de DAM
 
