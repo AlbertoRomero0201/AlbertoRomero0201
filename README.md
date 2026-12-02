@@ -31,6 +31,12 @@ Si, yo tambien creo que me estoy pasando de largo con esta cosa del "si" y "no",
 Lección del día, no me dejes solo con tu ordenador si usas linux, ejecutare el código del inicio del README.
 Sin mas dilación, investiga los repositorios como te plazca (no me pongan mala nota pls ;-;)
 
+| Repositorio | Descripción | Tecnología |
+|-------------|-------------|------------|
+| [practicas-EED](https://github.com/AlbertoRomero0201/Repositorio_EdD) | Entornos de Desarrollo | Git |
+| [programacion](https://github.com/AlbertoRomero0201/RepositorioProgramacion) | Programación | Java |
+| [Sistemas Informáticos](https://github.com/AlbertoRomero0201/RepositorioSistemasInformaticos) | Sistemas Informáticos | Windows/Linux |
+
 ![Snake animation](https://raw.githubusercontent.com/Namycoco/Namycoco/output/github-contribution-grid-snake.svg)
 
 </body>
